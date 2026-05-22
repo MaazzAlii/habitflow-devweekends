@@ -31,3 +31,108 @@ dist-ssr
 # Env
 .env
 .env.local
+# Dependencies
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API secrets / keys
+
+*.pem
+*.key
+
+# Build outputs
+
+dist/
+build/
+.next/
+out/
+
+# Vite cache
+
+.vite/
+
+# Logs
+
+logs/
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage / testing
+
+coverage/
+.nyc_output/
+
+# Temporary files
+
+tmp/
+temp/
+.cache/
+
+# MongoDB local files
+
+data/
+mongodb-data/
+
+# Runtime files
+
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Optional package manager locks
+
+# Uncomment if needed
+
+# package-lock.json
+
+# yarn.lock
+
+# pnpm-lock.yaml
+
+# Render / Vercel
+
+.vercel/
+.render/
+
+# Mac system files
+
+.AppleDouble
+.LSOverride
+
+# Windows system files
+
+Desktop.ini
+
+# Generated screenshots or exports
+
+screenshots/
+exports/
+
+# AI generated temp/debug files
+
+debug/
+test-output/
