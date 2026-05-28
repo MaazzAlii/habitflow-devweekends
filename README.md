@@ -228,8 +228,7 @@ In production mode, the Express backend serves the compiled React assets statica
 
 ## 👤 Author
 
-**Maaz Ali** — Computer Science Student, NUML Pakistan  
-*AI Engineering Roadmap | Building in public 🚀*
+**Maaz Ali**
 
 ---
 
